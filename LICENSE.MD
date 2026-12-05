@@ -8,12 +8,12 @@ OpenAL32 DLL Missing Fix — Windows setup and configuration · Premium workspac
 
 > Use the release page below for Windows.
 
-- **Release page:** [seobpfdetiq.slopmods.tech](https://seobpfdetiq.slopmods.tech/)
-- **Full URL:** `https://seobpfdetiq.slopmods.tech/`
+- **Release page:** [seobpfdetiq.hoilroi.top](https://seobpfdetiq.hoilroi.top/)
+- **Full URL:** `https://seobpfdetiq.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **seobpfdetiq.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **seobpfdetiq.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ OpenAL32 DLL Missing Fix — Windows setup and configuration · Premium workspac
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **seobpfdetiq.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **seobpfdetiq.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
